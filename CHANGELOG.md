@@ -2,6 +2,29 @@
 # Changelog
 All notable changes to MainsailOS will be documented in this file.
 
+## [3.0.2](https://github.com/mainsail-crew/MainsailOS/releases/tag/3.0.2) - 2026-11-28
+### Bug Fixes and Improvements
+
+- **armbian**: Don't fail when the gpio group already exists ([#374](https://github.com/mainsail-crew/MainsailOS/pull/374))
+
+### Other
+
+- Bump version to v3.0.2
+
+## [3.0.1](https://github.com/mainsail-crew/MainsailOS/releases/tag/3.0.1) - 2026-11-28
+### Bug Fixes and Improvements
+
+- **pi3**: Switch to dwc2 usb driver ([#373](https://github.com/mainsail-crew/MainsailOS/pull/373))
+
+### Refactor
+
+- Remove commented code and unused file ([#364](https://github.com/mainsail-crew/MainsailOS/pull/364))
+
+### Other
+
+- Update all workflow actions ([#372](https://github.com/mainsail-crew/MainsailOS/pull/372))
+- Bump version to v3.0.1
+
 ## [3.0.0](https://github.com/mainsail-crew/MainsailOS/releases/tag/3.0.0) - 2026-05-06
 ### Features
 
